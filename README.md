@@ -6,14 +6,14 @@ This project examines the relationship between digital capacity, health system i
 The study applies two-way fixed effects panel regression models, distributed lag specifications, and interaction models to evaluate whether digital technologies function as substitutes or complements to traditional health system inputs.
 
 ## Research Question
-Do digital technologies improve health outcomes independently, or do they become effective primarily when combined with stronger health system capacity?
+What is the impact of digital technologies on health outcomes in African countries, and how does this relationship vary with underlying health system capacity?
 
 ## Key Contribution
-This project studies **health production complementarities** between digital infrastructure (“bytes”) and traditional health system capacity (“bricks”) using a multi-country African panel dataset (2000–2022). The main contribution is testing whether digital health gains depend on institutional and workforce capacity.
+This project studies health production complementarities between digital infrastructure (“bytes”) and traditional health system capacity (“bricks”) using a multi-country African panel dataset (2000–2022). The main contribution is testing whether digital health gains depend on institutional and workforce capacity.
 
 ## Data
 
-The analysis uses a **panel dataset of African countries from 2000–2022**, constructed from multiple publicly available sources:
+The analysis uses a panel dataset of African countries from 2000–2022, constructed from multiple publicly available sources:
 
 - World Bank World Development Indicators (WDI)
 - World Health Organization (WHO) Global Health Observatory
